@@ -1,0 +1,6 @@
+{
+  "name": "PIVEE",
+  "description": "Political Intelligence and Voters Engagement Engine: A command dashboard for campaign analytics, regional mapping, voter sentiment analysis, and action simulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
